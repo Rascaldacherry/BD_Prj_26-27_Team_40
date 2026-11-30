@@ -1,0 +1,33 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Datasets
+data/
+
+# Trained models
+*.pkl
+*.joblib
+*.cbm
+
+# CatBoost
+catboost_info/
+
+# System files
+.DS_Store
+Thumbs.db
